@@ -20,13 +20,3 @@ This project helped me practice **JavaScript fundamentals, DOM manipulation, eve
 
 ---
 
-## 📚 What I Learned
-
-### 1. `for...of` Loop
-
-Used the `for...of` loop to iterate directly over elements in a collection.
-
-```javascript
-for (let radio of radios) {
-    radio.classList.remove('highlight')
-}
