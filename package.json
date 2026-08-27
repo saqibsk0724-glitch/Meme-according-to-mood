@@ -1,6 +1,6 @@
 {
-  "name": "Scrim-s02tiqc",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0fk/s0da0013fm/head",
+  "name": "meme generator",
+  "description": "",
   "scripts": {
     "start": "vite",
     "dev": "vite",
